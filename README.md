@@ -1,6 +1,5 @@
 # Atelier Saint-Honoré — Projet de datamining
-
-**Bachelor 3 — Sujet 7**  
+  
 **Objectif :** transformer les analyses clients en décisions commerciales mesurables pour la maison Atelier Saint-Honoré.
 
 > Les analyses portent sur le fichier nettoyé de 700 clients (`data/clean/clients_clean.csv`). Les montants sont exprimés en euros. Les résultats extrapolés à 6 400 clients sont des estimations et reposent sur l'hypothèse que l'échantillon est représentatif.
