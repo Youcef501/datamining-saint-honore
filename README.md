@@ -257,8 +257,6 @@ Le fichier compte **50 clients à 1 mois d'ancienneté contre 4 à 2 mois**, sig
 | 5. Relance | 187 | 8,9 % | 7,2 M€ | 2,9 M€ | Campagne de réactivation |
 | 6. Laisser tranquille | 135 | 8,1 % | 6,5 M€ | 2,0 M€ | Aucune sollicitation commerciale, suivi du SAV |
 
-![Groupes d'action](slides/synthese_groupes_action.png)
-
 **Recommandation.**
 - **78 clients portent 54 % du CA** : les protéger passe avant tout le reste. Leur prévision est fiable (72 sur 78 en niveau A).
 - **Les appels** : 112 clients, environ 5,5 M€ de CA annuel parmi ceux qui ne reviendraient pas. Si 10 % restent clients, **environ 546 000 € sauvés par an** (1,1 M€ à 20 %). Le taux de rétention est une hypothèse à mesurer en notant le résultat de chaque appel.
