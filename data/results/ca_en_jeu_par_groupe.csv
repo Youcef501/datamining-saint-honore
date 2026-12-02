@@ -1,0 +1,7 @@
+﻿groupe_action,action_recommandee,nb_clients,ca_12_mois_eur,prochain_achat_prevu_eur,ca_expose_depart_eur,risque_depart_moyen,part_ca_expose_pct,ca_expose_depart_extrapole_6400_eur,ca_12_mois_extrapole_6400_eur,prochain_achat_extrapole_6400_eur
+1. À vérifier d'abord,"Vérifier la fiche (date d'ouverture, retours) avant toute invitation ou appel",19,595870.0,54537.0,260152.24,0.59,6.5,2378535.0,5447954.0,498624.0
+2. À rappeler,Appel du vendeur ce mois-ci (40 appels maximum par boutique),112,963222.0,223413.0,652178.06,0.69,16.4,5962771.0,8806601.0,2042633.0
+3. Avant-première,"Inviter à l'avant-première, vendeur dédié",78,4747872.0,317552.0,1687849.59,0.38,42.4,15431768.0,43409115.0,2903333.0
+4. Invitation,Inviter à la collection,169,1063210.0,255240.0,504387.92,0.5,12.7,4611547.0,9720777.0,2333623.0
+5. Relance,Relance personnalisée (réactivation),187,786800.0,313343.0,481515.75,0.66,12.1,4402430.0,7193600.0,2864850.0
+6. Laisser tranquille,"Aucune sollicitation commerciale, suivre le SAV",135,715320.0,216559.0,399255.33,0.63,10.0,3650334.0,6540069.0,1979968.0
